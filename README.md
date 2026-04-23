@@ -1,4 +1,4 @@
-# video-karaoke-captions
+# its creates new subtitles
 
 Karaoke-style word-highlighted captions for music videos, including distorted or AI-generated audio. Uses the [Audioshake](https://www.audioshake.ai/) alignment API for precise word-level timestamps, then burns animated captions into the video with ffmpeg.
 

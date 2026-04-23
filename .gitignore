@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
